@@ -1,0 +1,7 @@
+{
+  "name": "Cleaver - Live Voice Chat",
+  "description": "An aggressive, unfiltered voice companion powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

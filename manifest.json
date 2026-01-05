@@ -1,0 +1,28 @@
+{
+  "name": "Cleaver - The Butcher AI",
+  "short_name": "Cleaver",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://api.iconify.design/game-icons:meat-cleaver.svg?color=%23ff0000",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    },
+    {
+      "src": "https://api.iconify.design/game-icons:meat-cleaver.svg?color=%23ff0000",
+      "type": "image/svg+xml",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://api.iconify.design/game-icons:meat-cleaver.svg?color=%23ff0000",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}
